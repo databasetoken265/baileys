@@ -1,16 +1,15 @@
 {
-  "name": "@vonex/baileys",
+  "name": "baileys",
   "type": "module",
-  "version": "7.0.0-vonex.1",
-  "description": "Vonex Baileys - WhatsApp Web API",
+  "version": "7.0.0-rc14",
+  "description": "A WebSockets library for interacting with WhatsApp Web",
   "keywords": [
     "whatsapp",
     "automation"
   ],
-  "homepage": "https://github.com/theo-star227/baileys",
+  "homepage": "https://github.com/WhiskeySockets/Baileys/",
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/theo-star227/baileys.git"
+    "url": "git@github.com:WhiskeySockets/Baileys.git"
   },
   "license": "MIT",
   "author": "Rajeh Taher",
@@ -21,9 +20,7 @@
     "WAProto/**/*",
     "engine-requirements.js"
   ],
-}
   "scripts": {
-    "prepare": "npm run build",
     "build:all": "npm run build && npm run build:docs",
     "build:docs": "typedoc",
     "build": "tsc -P tsconfig.build.json && tsc-esm-fix --tsconfig=tsconfig.build.json --ext=.js",
