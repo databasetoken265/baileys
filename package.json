@@ -2,14 +2,15 @@
   "name": "@vonex/baileys",
   "type": "module",
   "version": "7.0.0-vonex.1",
-  "description": "A WebSockets library for interacting with WhatsApp Web",
+  "description": "Vonex Baileys - WhatsApp Web API",
   "keywords": [
     "whatsapp",
     "automation"
   ],
-  "homepage": "https://github.com/WhiskeySockets/Baileys/",
+  "homepage": "https://github.com/theo-star227/baileys",
   "repository": {
-    "url": "git+https://github.com/theo-star227/vonex-baileys.git"
+    "type": "git",
+    "url": "git+https://github.com/theo-star227/baileys.git"
   },
   "license": "MIT",
   "author": "Rajeh Taher",
